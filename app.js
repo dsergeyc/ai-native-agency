@@ -20,7 +20,7 @@
 
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var els = document.querySelectorAll(
-      ".bento, .steps, .service-card, .case, .strip, .contact, .about__aside"
+      ".bento, .cred-row, .steps, .service-card, .case, .strip, .contact, .about__aside, #roadmap"
     );
     els.forEach(function (el) {
       el.classList.add("js-reveal");
