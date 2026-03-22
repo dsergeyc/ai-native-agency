@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07080d" />
+    <title>Denis Sergeychik — AI-Native Checkout & Monetization</title>
+    <meta
+      name="description"
+      content="AI-native agency specializing in checkout optimization, paywalls, and monetization systems for product-led SaaS. Turn usage into revenue."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="mesh mesh--a" aria-hidden="true"></div>
+    <div class="mesh mesh--b" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__text">Denis Sergeychik</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="#focus">Focus</a>
+          <a href="#impact">Impact</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="header__actions">
+          <a class="btn btn--ghost" href="#contact">Contact</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="nav"
+            aria-label="Open menu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <div class="hero__badges">
+              <span class="pill pill--accent">AI-native</span>
+              <span class="pill">Checkout optimization</span>
+              <span class="pill">Product-led SaaS</span>
+            </div>
+            <h1 class="hero__title">
+              Turn the moment of
+              <span class="gradient-text">payment</span>
+              into your growth engine.
+            </h1>
+            <p class="hero__lead">
+              Most teams don’t need more traffic—they need sharper monetization.
+              We combine product craft with AI-accelerated research and
+              experimentation to fix checkout, paywalls, and packaging where
+              revenue actually leaks.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#contact">Book a conversation</a>
+              <a class="btn btn--secondary" href="#services">View engagements</a>
+            </div>
+            <p class="hero__note">
+              Limited availability · Hands-on founder-led work
+            </p>
+          </div>
+          <div class="hero__panel" aria-hidden="true">
+            <div class="checkout-card">
+              <div class="checkout-card__top">
+                <span class="checkout-card__dot"></span>
+                <span class="checkout-card__label">Checkout · Live experiment</span>
+              </div>
+              <div class="checkout-card__row">
+                <span>Friction index</span>
+                <span class="checkout-card__value checkout-card__value--good">−38%</span>
+              </div>
+              <div class="checkout-card__row">
+                <span>Conversion lift</span>
+                <span class="checkout-card__value">+12.4%</span>
+              </div>
+              <div class="checkout-card__bar">
+                <div class="checkout-card__bar-fill"></div>
+              </div>
+              <p class="checkout-card__hint">
+                Systems over screens—pricing, timing, trust, flow.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento: positioning + stats -->
+      <section class="section" id="focus">
+        <div class="container">
+          <p class="section__eyebrow">What we optimize</p>
+          <h2 class="section__title">
+            AI-native workflows. Human judgment on what ships.
+          </h2>
+          <p class="section__subtitle">
+            We design revenue systems—not one-off screens. Checkout sits at the
+            center: the clearest signal of intent, trust, and value.
+          </p>
+
+          <div class="bento">
+            <article class="bento__item bento__item--wide glass">
+              <h3 class="bento__heading">Checkout-first monetization</h3>
+              <p class="bento__text">
+                Fewer steps, clearer plans, stronger trust signals, and
+                experiment-ready components—so every iteration compounds.
+              </p>
+              <ul class="tag-row">
+                <li>Flow &amp; friction</li>
+                <li>Pricing display</li>
+                <li>Payment UX</li>
+                <li>Experimentation</li>
+              </ul>
+            </article>
+            <article class="bento__item glass">
+              <p class="bento__label">Incremental ARR</p>
+              <p class="bento__stat">+$32M</p>
+              <p class="bento__muted">Checkout redesign</p>
+            </article>
+            <article class="bento__item glass">
+              <p class="bento__label">Packaging &amp; bundles</p>
+              <p class="bento__stat">+$14M</p>
+              <p class="bento__muted">Merchandising strategy</p>
+            </article>
+            <article class="bento__item bento__item--tall glass">
+              <h3 class="bento__heading">Full funnel</h3>
+              <ul class="bento__list">
+                <li>Paywalls &amp; upgrade paths</li>
+                <li>Pricing &amp; packaging</li>
+                <li>Upgrade flows</li>
+                <li>Experimentation frameworks</li>
+              </ul>
+            </article>
+            <article class="bento__item glass">
+              <p class="bento__label">Scale</p>
+              <p class="bento__stat">Multi‑product</p>
+              <p class="bento__muted">Paywall platform &amp; systems</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section class="section section--band" id="impact">
+        <div class="container">
+          <p class="section__eyebrow">How it works</p>
+          <h2 class="section__title">From diagnosis to a system that keeps winning</h2>
+          <div class="steps">
+            <div class="step">
+              <span class="step__num">01</span>
+              <h3 class="step__title">Diagnose</h3>
+              <p class="step__text">
+                Find where revenue leaks across your monetization funnel—especially
+                at checkout and upgrade moments.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step__num">02</span>
+              <h3 class="step__title">Redesign</h3>
+              <p class="step__text">
+                Ship high-impact changes to paywalls, pricing, and checkout with
+                clear hypotheses and measurement.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step__num">03</span>
+              <h3 class="step__title">Systemize</h3>
+              <p class="step__text">
+                Install a repeatable experimentation model so improvements don’t
+                stop after launch.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Audience -->
+      <section class="section">
+        <div class="container narrow">
+          <p class="section__eyebrow">Who it’s for</p>
+          <h2 class="section__title">Built for product-led SaaS at the revenue inflection</h2>
+          <ul class="audience">
+            <li>
+              <span class="audience__icon" aria-hidden="true">◆</span>
+              Product-led SaaS with self-serve motion
+            </li>
+            <li>
+              <span class="audience__icon" aria-hidden="true">◆</span>
+              Strong usage, stubborn conversion
+            </li>
+            <li>
+              <span class="audience__icon" aria-hidden="true">◆</span>
+              Teams ready to treat checkout as a growth surface
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sprint CTA strip -->
+      <section class="section">
+        <div class="container">
+          <div class="strip glass">
+            <div class="strip__text">
+              <p class="strip__eyebrow">14-day sprint</p>
+              <h2 class="strip__title">Fix your highest-impact monetization issues—fast</h2>
+              <p class="strip__sub">
+                Audit, checkout &amp; paywall redesign direction, packaging
+                recommendations, and an experimentation roadmap.
+              </p>
+            </div>
+            <a class="btn btn--primary btn--lg" href="#contact">Start with a sprint</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section" id="services">
+        <div class="container">
+          <p class="section__eyebrow">Services</p>
+          <h2 class="section__title">Engagements that match your stage</h2>
+          <div class="services">
+            <article class="service-card glass">
+              <h3 class="service-card__title">14-Day Monetization Sprint</h3>
+              <p class="service-card__desc">
+                Focused sprint to find and fix top revenue opportunities.
+              </p>
+              <div class="service-card__block">
+                <p class="service-card__label">Includes</p>
+                <ul>
+                  <li>Full monetization audit</li>
+                  <li>Paywall &amp; checkout redesign</li>
+                  <li>Pricing &amp; packaging recs</li>
+                  <li>Experimentation roadmap</li>
+                </ul>
+              </div>
+              <div class="service-card__block">
+                <p class="service-card__label">Outcomes</p>
+                <ul>
+                  <li>Higher conversion</li>
+                  <li>Better ARPU / LTV</li>
+                  <li>Clear next steps</li>
+                </ul>
+              </div>
+            </article>
+            <article class="service-card glass">
+              <h3 class="service-card__title">Ongoing Optimization</h3>
+              <p class="service-card__desc">
+                Continuous experiments on paywalls, checkout, and packaging.
+              </p>
+              <ul>
+                <li>Monthly experiments</li>
+                <li>New monetization concepts</li>
+                <li>Performance analysis</li>
+                <li>Iteration on paywalls &amp; checkout</li>
+              </ul>
+            </article>
+            <article class="service-card glass">
+              <h3 class="service-card__title">Monetization System Design</h3>
+              <p class="service-card__desc">
+                Build or rebuild your monetization foundation.
+              </p>
+              <ul>
+                <li>Paywall systems</li>
+                <li>Upgrade logic</li>
+                <li>Packaging strategy</li>
+                <li>Cross-product monetization</li>
+              </ul>
+            </article>
+            <article class="service-card service-card--accent glass">
+              <h3 class="service-card__title">Custom</h3>
+              <p class="service-card__desc">
+                Tailored to your product, team, and growth stage.
+              </p>
+              <a class="service-card__link" href="#contact">Discuss scope →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case studies -->
+      <section class="section section--band" id="work">
+        <div class="container">
+          <p class="section__eyebrow">Selected impact</p>
+          <h2 class="section__title">Outcomes, not aesthetics decks</h2>
+          <div class="cases">
+            <article class="case glass">
+              <p class="case__metric">+$32M</p>
+              <p class="case__label">ARR · Checkout redesign</p>
+              <p class="case__text">
+                End-to-end checkout to reduce friction and lift conversion—simpler
+                flow, clearer pricing, stronger trust.
+              </p>
+            </article>
+            <article class="case glass">
+              <p class="case__metric">+$14M</p>
+              <p class="case__label">ARR · Bundled merchandising</p>
+              <p class="case__text">
+                New packaging and bundling across products—better value story,
+                optimized plan structure.
+              </p>
+            </article>
+            <article class="case glass">
+              <p class="case__metric">0→1</p>
+              <p class="case__label">Paywall platform</p>
+              <p class="case__text">
+                Scalable paywall system across products—monetization at scale,
+                standardized experimentation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container about">
+          <div class="about__main">
+            <p class="section__eyebrow">About</p>
+            <h2 class="section__title">Denis Sergeychik</h2>
+            <p class="about__role">Product design leader · Monetization &amp; growth</p>
+            <p>
+              15+ years in commerce, platform, and product-led growth—helping
+              companies turn usage into revenue. Recent work includes monetization
+              initiatives driving tens of millions in incremental ARR.
+            </p>
+            <div class="about__grid">
+              <div>
+                <h3 class="about__h">Approach</h3>
+                <p>Systems, not surface tweaks:</p>
+                <ul>
+                  <li>How users encounter value</li>
+                  <li>When they’re asked to pay</li>
+                  <li>What they’re offered</li>
+                  <li>How friction is removed</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="about__h">Philosophy</h3>
+                <p>Good monetization isn’t tricks—it’s clarity, timing, and value alignment.</p>
+              </div>
+            </div>
+            <p class="about__limited">Limited engagements. Hands-on by design.</p>
+          </div>
+          <aside class="about__aside glass">
+            <p class="about__quote">
+              We don’t just design interfaces—we design <strong>revenue systems</strong>.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section--contact" id="contact">
+        <div class="container">
+          <div class="contact glass">
+            <div class="contact__copy">
+              <p class="section__eyebrow">Get in touch</p>
+              <h2 class="contact__title">Tell me about your checkout and conversion goals</h2>
+              <p class="contact__sub">
+                Include your product, current challenges, and what you’re trying
+                to improve.
+              </p>
+              <ul class="contact__list">
+                <li>Product &amp; stage</li>
+                <li>Checkout / paywall pain</li>
+                <li>Success metrics</li>
+              </ul>
+            </div>
+            <div class="contact__actions">
+              <a class="btn btn--primary btn--lg btn--block" href="mailto:dsergeyc@gmail.com?subject=Checkout%20%26%20monetization">
+                dsergeyc@gmail.com
+              </a>
+              <a
+                class="btn btn--secondary btn--block"
+                href="https://linkedin.com/in/denis-sergeychik"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <p class="contact__fine">Limited availability</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__brand">Denis Sergeychik</p>
+        <p class="footer__tagline">AI-native monetization · Checkout optimization</p>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
