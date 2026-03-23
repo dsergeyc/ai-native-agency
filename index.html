@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#07080d" />
-    <title>AI Native Agency — Checkout & Monetization for Product-Led SaaS</title>
+    <meta name="theme-color" content="#f8f7f4" />
+    <title>AI Native Agency — Premium Checkout &amp; Monetization for PLG SaaS</title>
     <meta
       name="description"
-      content="AI-native agency by Denis Sergeychik. Checkout optimization, paywalls, and monetization systems—design leadership from Adobe, ex-Apple. Turn usage into revenue."
+      content="Premium checkout and monetization for PLG SaaS—senior-led systems, not AI slop. Research, experiments, and design from experience at top product companies."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Outfit:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -24,24 +24,34 @@
 
     <header class="header">
       <div class="container header__inner">
-        <a class="logo" href="#top">
+        <a class="logo" href="#main">
           <span class="logo__mark" aria-hidden="true"></span>
           <span class="logo__stack">
             <span class="logo__text">AI Native Agency</span>
-            <span class="logo__sub">Denis Sergeychik</span>
+            <span class="logo__sub">Checkout and Monetization</span>
           </span>
         </a>
         <nav class="nav" id="nav" aria-label="Primary">
-          <a href="#why">Why us</a>
-          <a href="#focus">Focus</a>
-          <a href="#impact">Impact</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#focus">Capabilities</a>
+          <a href="#impact">Process</a>
           <a href="#services">Services</a>
-          <a href="#work">Work</a>
-          <a href="#roadmap">Roadmap</a>
-          <a href="#about">About</a>
+          <a href="#pricing">Investment</a>
+          <a href="#lead">Audit</a>
+          <a href="#principles">Principles</a>
         </nav>
         <div class="header__actions">
-          <a class="btn btn--ghost" href="#contact">Contact</a>
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Appearance"
+          >
+            <span class="theme-toggle__thumb" aria-hidden="true"></span>
+          </button>
+          <a class="btn btn--primary header__cta" href="#lead">Let’s talk</a>
           <button
             type="button"
             class="menu-toggle"
@@ -56,45 +66,134 @@
       </div>
     </header>
 
-    <main id="top">
+    <main id="main" tabindex="-1">
       <!-- Hero -->
-      <section class="hero">
+      <section class="hero hero--agentic">
+        <div class="hero__ambient" aria-hidden="true">
+          <div class="hero__ambient-blob hero__ambient-blob--1"></div>
+          <div class="hero__ambient-blob hero__ambient-blob--2"></div>
+        </div>
         <div class="container hero__grid">
           <div class="hero__copy">
             <div class="hero__badges">
-              <span class="pill pill--accent">AI-native agency</span>
+              <span class="pill pill--accent">Premium segment</span>
               <span class="pill">Checkout &amp; monetization</span>
-              <span class="pill">Product-led SaaS</span>
+              <span class="pill">PLG SaaS</span>
             </div>
             <h1 class="hero__title">
-              Turn the moment of
-              <span class="gradient-text">payment</span>
-              into your growth engine.
+              <span class="hero__title-line">Stop losing revenue at</span>
+              <span class="hero__typing-wrap" aria-live="polite">
+                <span class="gradient-text hero__typing" id="heroTyping">checkout</span>
+              </span>
+              <span class="hero__title-line hero__title-line--sub">—when usage is already there.</span>
             </h1>
-            <p class="hero__lead">
-              Most teams don’t need more traffic—they need sharper monetization at
-              the moment of truth: checkout, upgrade, and packaging. This agency
-              pairs senior product-design craft (I lead design at
-              <strong>Adobe</strong>; before that, <strong>Apple</strong>) with
-              AI-accelerated research and experimentation—so you ship fewer
-              guesses and more revenue.
+            <div class="intent-switch" role="tablist" aria-label="Choose context">
+              <button
+                type="button"
+                class="intent-switch__btn is-active"
+                role="tab"
+                aria-selected="true"
+                id="intent-plg"
+                data-intent="plg"
+              >
+                PLG &amp; self-serve
+              </button>
+              <button
+                type="button"
+                class="intent-switch__btn"
+                role="tab"
+                aria-selected="false"
+                id="intent-ent"
+                data-intent="enterprise"
+              >
+                Scale &amp; multi-product
+              </button>
+            </div>
+            <p class="hero__lead" id="heroLead">
+              Strong activation, weak conversion usually isn’t a traffic problem—it’s
+              paywalls, packaging, upgrade paths, and checkout friction. We design
+              and ship <strong>monetization systems</strong> with AI-accelerated
+              research, variants, and experiment plans—so your team ships fewer
+              guesses and more measurable ARR lift. Senior-led work from experience
+              at top product companies—not generic AI output.
             </p>
-            <div class="hero__cta">
-              <a class="btn btn--primary" href="#contact">Book a conversation</a>
-              <a class="btn btn--secondary" href="#services">View engagements</a>
+            <div class="hero__cta hero__cta--primary">
+              <a class="hero-pill" href="#lead">
+                <span class="hero-pill__avatars" aria-hidden="true">
+                  <span class="hero-pill__avatar hero-pill__avatar--a"></span>
+                  <span class="hero-pill__avatar hero-pill__avatar--b"></span>
+                  <span class="hero-pill__avatar hero-pill__avatar--c"></span>
+                </span>
+                <span class="hero-pill__label">Talk to an expert</span>
+                <span class="hero-pill__divider" aria-hidden="true"></span>
+                <span class="hero-pill__chev" aria-hidden="true">›</span>
+              </a>
+              <p class="hero-pill__sub">
+                Opens a short email capture—reply same day when possible.
+              </p>
+            </div>
+            <div class="hero__cta hero__cta--secondary">
+              <a class="btn btn--ghost btn--inline" href="mailto:dsergeyc@gmail.com?subject=AI%20Native%20Agency%20%E2%80%94%20quick%20question">Email a question</a>
             </div>
             <p class="hero__note">
-              New engagements · Founder-led · Select clients
+              Retainers · Custom systems · Limited concurrent work
             </p>
           </div>
           <div class="hero__panel" aria-hidden="true">
-            <div class="checkout-card">
+            <div class="hero__visual-deco">
+              <svg
+                class="hero__ring"
+                viewBox="0 0 200 200"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient id="heroRingGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#34d3c6" stop-opacity="0.9" />
+                    <stop offset="55%" stop-color="#6366f1" stop-opacity="0.5" />
+                    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.35" />
+                  </linearGradient>
+                </defs>
+                <circle
+                  cx="100"
+                  cy="100"
+                  r="88"
+                  stroke="url(#heroRingGrad)"
+                  stroke-width="1.25"
+                  stroke-dasharray="40 28"
+                  opacity="0.85"
+                />
+                <circle
+                  cx="100"
+                  cy="100"
+                  r="72"
+                  stroke="url(#heroRingGrad)"
+                  stroke-width="0.75"
+                  stroke-dasharray="8 14"
+                  opacity="0.45"
+                />
+              </svg>
+            </div>
+            <a class="hero-mini-form glass" href="#lead">
+              <p class="hero-mini-form__spark" aria-hidden="true">✦</p>
+              <h3 class="hero-mini-form__title">Tell us about yourself</h3>
+              <div class="hero-mini-form__fields" aria-hidden="true">
+                <span class="hero-mini-form__line hero-mini-form__line--accent"></span>
+                <span class="hero-mini-form__line"></span>
+                <span class="hero-mini-form__line"></span>
+                <span class="hero-mini-form__line hero-mini-form__line--short"></span>
+              </div>
+              <p class="hero-mini-form__hint">Tap to share your context →</p>
+            </a>
+            <div class="checkout-card hero__float">
+              <div class="hero__float-orb" aria-hidden="true"></div>
               <div class="checkout-card__top">
                 <span class="checkout-card__dot"></span>
-                <span class="checkout-card__label">Checkout · Live experiment</span>
+                <span class="checkout-card__label">MONETIZATION SURFACE · Example</span>
               </div>
               <div class="checkout-card__row">
-                <span>Friction index</span>
+                <span>Friction removed</span>
                 <span class="checkout-card__value checkout-card__value--good">−38%</span>
               </div>
               <div class="checkout-card__row">
@@ -105,68 +204,155 @@
                 <div class="checkout-card__bar-fill"></div>
               </div>
               <p class="checkout-card__hint">
-                Systems over screens—pricing, timing, trust, flow.
+                Same product—clearer path to payment, pricing, and trust.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Credibility -->
-      <section class="section section--cred" id="why">
+      <!-- Credibility · Solute-style stat row (qualitative, no vanity metrics) -->
+      <section class="section section--stats" aria-label="Why this practice">
         <div class="container">
-          <p class="section__eyebrow">Why this isn’t generic “CRO”</p>
-          <h2 class="section__title section__title--wide">
-            Operator-grade checkout craft—then we scale it with AI
-          </h2>
-          <div class="cred-row">
+          <div class="cred-row cred-row--stats">
             <article class="cred glass">
-              <p class="cred__kicker">Today</p>
-              <p class="cred__headline">Design Manager, Adobe</p>
+              <p class="cred__kicker">Experience</p>
+              <p class="cred__headline">Top-tier product orgs</p>
               <p class="cred__body">
-                Shipping at the intersection of creative tools, commerce, and
-                platform-scale UX—where small friction in pay paths compounds fast.
+                Depth from shipping inside serious product &amp; growth teams—applied to
+                monetization with the same bar for clarity and craft.
               </p>
             </article>
             <article class="cred glass">
-              <p class="cred__kicker">Prior</p>
-              <p class="cred__headline">Apple · 3 years</p>
+              <p class="cred__kicker">Delivery</p>
+              <p class="cred__headline">Systems, not decks</p>
               <p class="cred__body">
-                Product design in an environment where trust, clarity, and
-                every step of the purchase journey are non-negotiable.
+                Specs, experiments, and measurement loops your team can run—so wins
+                compound instead of living in a PDF.
               </p>
             </article>
             <article class="cred glass">
-              <p class="cred__kicker">Track record</p>
-              <p class="cred__headline">Monetization outcomes</p>
+              <p class="cred__kicker">Capacity</p>
+              <p class="cred__headline">Selective by design</p>
               <p class="cred__body">
-                Led initiatives driving tens of millions in incremental ARR—checkout,
-                packaging, and systems—not slides.
+                Limited concurrent work so each project gets attention and
+                continuity—not a rotating cast.
+              </p>
+            </article>
+            <article class="cred glass">
+              <p class="cred__kicker">Judgment</p>
+              <p class="cred__headline">AI accelerates, humans decide</p>
+              <p class="cred__body">
+                AI speeds research and iteration; strategy and what ships to customers
+                stay human—no slop, no theater.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Bento: positioning + stats -->
-      <section class="section" id="focus">
+      <!-- Trust marquee -->
+      <section class="trust-marquee" aria-label="Proof points">
+        <div class="trust-marquee__track">
+          <div class="trust-marquee__content">
+            <span>Checkout, paywalls &amp; monetization systems</span>
+            <span>·</span>
+            <span>Independent practice</span>
+            <span>·</span>
+            <span>Paywall &amp; checkout flows</span>
+            <span>·</span>
+            <span>Experiment-led monetization</span>
+            <span>·</span>
+          </div>
+          <div class="trust-marquee__content trust-marquee__content--dup" aria-hidden="true">
+            <span>Checkout, paywalls &amp; monetization systems</span>
+            <span>·</span>
+            <span>Independent practice</span>
+            <span>·</span>
+            <span>Paywall &amp; checkout flows</span>
+            <span>·</span>
+            <span>Experiment-led monetization</span>
+            <span>·</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solutions: problems + AI-native definition -->
+      <section class="section" id="solutions">
         <div class="container">
-          <p class="section__eyebrow">What we optimize</p>
-          <h2 class="section__title">
-            AI-native workflows today. Agents on the roadmap.
+          <p class="section__eyebrow">What we solve</p>
+          <h2 class="section__title section__title--wide">
+            Revenue leaks at checkout and paywalls—not in traffic alone
           </h2>
           <p class="section__subtitle">
-            We design revenue systems—not one-off screens. Checkout is the
-            clearest signal of intent, trust, and value—and the fastest place to
-            recover revenue when you’re already product-led.
+            We compress the gap between “users love the product”
+            and “revenue matches usage”—with design, packaging, and experiments
+            wired to metrics you already track.
           </p>
 
-          <div class="bento">
-            <article class="bento__item bento__item--wide glass">
+          <div class="solution-grid">
+            <article class="solution-card glass">
+              <h3 class="solution-card__title">Checkout &amp; upgrade friction</h3>
+              <p class="solution-card__text">
+                Too many steps, unclear totals, weak trust, plan confusion—fixed with
+                flows and UI that reduce drop-off where intent is highest.
+              </p>
+            </article>
+            <article class="solution-card glass">
+              <h3 class="solution-card__title">Pricing &amp; packaging clarity</h3>
+              <p class="solution-card__text">
+                Plans that are hard to compare or bundles that don’t read as
+                value—reframed so the right upgrade path is obvious in-product.
+              </p>
+            </article>
+            <article class="solution-card glass">
+              <h3 class="solution-card__title">Paywalls that match the product</h3>
+              <p class="solution-card__text">
+                Timing, messaging, and surfaces that align “ask for money” with
+                real value moments—not generic modal spam.
+              </p>
+            </article>
+            <article class="solution-card glass">
+              <h3 class="solution-card__title">Experimentation that compounds</h3>
+              <p class="solution-card__text">
+                Hypotheses, variants, and measurement loops so each test informs
+                the next—not one-off button color tweaks.
+              </p>
+            </article>
+          </div>
+
+          <div class="ai-native-callout glass">
+            <h3 class="ai-native-callout__title">What “AI-native” means here</h3>
+            <p class="ai-native-callout__lead">
+              Not chatbots on your marketing site—<strong>accelerated delivery</strong> for monetization work:
+            </p>
+            <ul class="ai-native-callout__list">
+              <li>Faster research synthesis, competitive scans, and variant exploration</li>
+              <li>Structured experiment specs and clearer handoff to engineering</li>
+              <li>Room to add <strong>agents</strong> later for QA, insight loops, and ops—without losing human judgment on strategy and trust</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento: positioning + stats -->
+      <section class="section section--band" id="focus">
+        <div class="container">
+          <p class="section__eyebrow">Capabilities</p>
+          <h2 class="section__title">
+            Systems you can ship, measure, and extend
+          </h2>
+          <p class="section__subtitle">
+            Checkout stays the anchor—the clearest signal of intent and trust—while
+            we connect paywalls, plans, and experiments into one coherent system.
+          </p>
+
+          <div class="bento bento--pair">
+            <article class="bento__item glass">
               <h3 class="bento__heading">Checkout-first monetization</h3>
               <p class="bento__text">
                 Fewer steps, clearer plans, stronger trust signals, and
-                experiment-ready components—so every iteration compounds.
+                experiment-ready patterns so every iteration compounds.
               </p>
               <ul class="tag-row">
                 <li>Flow &amp; friction</li>
@@ -176,17 +362,7 @@
               </ul>
             </article>
             <article class="bento__item glass">
-              <p class="bento__label">Incremental ARR</p>
-              <p class="bento__stat">+$32M</p>
-              <p class="bento__muted">Checkout redesign</p>
-            </article>
-            <article class="bento__item glass">
-              <p class="bento__label">Packaging &amp; bundles</p>
-              <p class="bento__stat">+$14M</p>
-              <p class="bento__muted">Merchandising strategy</p>
-            </article>
-            <article class="bento__item bento__item--tall glass">
-              <h3 class="bento__heading">Full funnel</h3>
+              <h3 class="bento__heading">Full funnel coverage</h3>
               <ul class="bento__list">
                 <li>Paywalls &amp; upgrade paths</li>
                 <li>Pricing &amp; packaging</li>
@@ -194,43 +370,69 @@
                 <li>Experimentation frameworks</li>
               </ul>
             </article>
-            <article class="bento__item glass">
-              <p class="bento__label">Scale</p>
-              <p class="bento__stat">Multi‑product</p>
-              <p class="bento__muted">Paywall platform &amp; systems</p>
-            </article>
           </div>
         </div>
       </section>
 
       <!-- Process -->
-      <section class="section section--band" id="impact">
+      <section class="section" id="impact">
         <div class="container">
-          <p class="section__eyebrow">How it works</p>
-          <h2 class="section__title">From diagnosis to a system that keeps winning</h2>
+          <p class="section__eyebrow">How we work</p>
+          <h2 class="section__title">Analyze → design solution → systemize</h2>
+          <p class="section__subtitle workflow__intro">
+            Transparent flow—human strategy at every node; AI accelerates synthesis and
+            specs in between.
+          </p>
+          <div class="workflow" aria-hidden="true">
+            <ol class="workflow__list">
+              <li class="workflow__step">
+                <span class="workflow__dot"></span>
+                <span class="workflow__label">Context &amp; data</span>
+              </li>
+              <li class="workflow__arrow" aria-hidden="true">→</li>
+              <li class="workflow__step">
+                <span class="workflow__dot"></span>
+                <span class="workflow__label">Analyze</span>
+              </li>
+              <li class="workflow__arrow" aria-hidden="true">→</li>
+              <li class="workflow__step workflow__step--accent">
+                <span class="workflow__dot"></span>
+                <span class="workflow__label">Design solution</span>
+              </li>
+              <li class="workflow__arrow" aria-hidden="true">→</li>
+              <li class="workflow__step">
+                <span class="workflow__dot"></span>
+                <span class="workflow__label">Measure &amp; iterate</span>
+              </li>
+            </ol>
+            <p class="workflow__out">
+              <span class="workflow__out-arrow" aria-hidden="true">↓</span>
+              <span class="workflow__out-label">Compound ARR over time</span>
+            </p>
+          </div>
           <div class="steps">
             <div class="step">
               <span class="step__num">01</span>
-              <h3 class="step__title">Diagnose</h3>
+              <h3 class="step__title">Analyze</h3>
               <p class="step__text">
-                Find where revenue leaks across your monetization funnel—especially
-                at checkout and upgrade moments.
+                Map where revenue leaks across paywall, plan, and checkout—using
+                data you already have plus targeted UX review.
               </p>
             </div>
             <div class="step">
               <span class="step__num">02</span>
-              <h3 class="step__title">Redesign</h3>
+              <h3 class="step__title">Design solution</h3>
               <p class="step__text">
-                Ship high-impact changes to paywalls, pricing, and checkout with
-                clear hypotheses and measurement.
+                Ship high-impact changes with clear hypotheses, specs, and success
+                metrics—not mockups without owners.
               </p>
             </div>
             <div class="step">
               <span class="step__num">03</span>
               <h3 class="step__title">Systemize</h3>
               <p class="step__text">
-                Install a repeatable experimentation model so improvements don’t
-                stop after launch.
+                Leave a repeatable experiment and iteration model so wins don’t
+                stop after the first launch.
               </p>
             </div>
           </div>
@@ -238,61 +440,24 @@
       </section>
 
       <!-- Audience -->
-      <section class="section">
+      <section class="section section--band">
         <div class="container narrow">
-          <p class="section__eyebrow">Who it’s for</p>
-          <h2 class="section__title">Product-led SaaS teams at the revenue inflection</h2>
+          <p class="section__eyebrow">Fit</p>
+          <h2 class="section__title">Built for PLG teams past “just add traffic”</h2>
           <ul class="audience">
             <li>
               <span class="audience__icon" aria-hidden="true">◆</span>
-              Self-serve PLG with real usage—but paywall and checkout underperform
+              Real usage and activation—but conversion, expansion, or ARPU lag expectations
             </li>
             <li>
               <span class="audience__icon" aria-hidden="true">◆</span>
-              Complex plans, bundles, or cross-sell—and the purchase path feels heavier than the product
+              Complex plans, bundles, or cross-sell—the purchase path feels heavier than the core product
             </li>
             <li>
               <span class="audience__icon" aria-hidden="true">◆</span>
-              Leadership that wants design + systems + measurement—not another audit deck
+              You want design + systems + measurement—not another PDF audit
             </li>
           </ul>
-        </div>
-      </section>
-
-      <!-- Roadmap: agents -->
-      <section class="section section--band" id="roadmap">
-        <div class="container narrow">
-          <p class="section__eyebrow">Roadmap</p>
-          <h2 class="section__title">Agents are part of the plan—not the gimmick</h2>
-          <p class="roadmap__text">
-            <strong>Today:</strong> AI-accelerated research, synthesis, variant
-            exploration, and experiment design—so your team moves faster without
-            lowering the bar on what ships.
-          </p>
-          <p class="roadmap__text">
-            <strong>Next:</strong> purpose-built agents for monetization ops (e.g.
-            pricing/checkout QA, experiment hygiene, insight loops)—always with
-            human judgment on strategy and customer trust. If you’re planning an
-            agent roadmap, we can align product, design, and measurement so it
-            actually moves ARR.
-          </p>
-        </div>
-      </section>
-
-      <!-- Sprint CTA strip -->
-      <section class="section">
-        <div class="container">
-          <div class="strip glass">
-            <div class="strip__text">
-              <p class="strip__eyebrow">14-day sprint</p>
-              <h2 class="strip__title">Fix your highest-impact monetization issues—fast</h2>
-              <p class="strip__sub">
-                Audit, checkout &amp; paywall redesign direction, packaging
-                recommendations, and an experimentation roadmap.
-              </p>
-            </div>
-            <a class="btn btn--primary btn--lg" href="#contact">Start with a sprint</a>
-          </div>
         </div>
       </section>
 
@@ -300,51 +465,54 @@
       <section class="section" id="services">
         <div class="container">
           <p class="section__eyebrow">Services</p>
-          <h2 class="section__title">Engagements that match your stage</h2>
+          <h2 class="section__title">Ways to work together</h2>
+          <p class="section__subtitle">
+            Work scoped to your funnel, team, and timeline—not generic “AI design.”
+          </p>
           <div class="services">
             <article class="service-card glass">
-              <h3 class="service-card__title">14-Day Monetization Sprint</h3>
+              <h3 class="service-card__title">Focused monetization</h3>
               <p class="service-card__desc">
-                Focused sprint to find and fix top revenue opportunities.
+                A focused window to find and fix the highest-leverage monetization gaps.
               </p>
               <div class="service-card__block">
-                <p class="service-card__label">Includes</p>
+                <p class="service-card__label">Typical deliverables</p>
                 <ul>
-                  <li>Full monetization audit</li>
-                  <li>Paywall &amp; checkout redesign</li>
-                  <li>Pricing &amp; packaging recs</li>
+                  <li>Monetization &amp; funnel audit</li>
+                  <li>Paywall &amp; checkout redesign direction</li>
+                  <li>Pricing &amp; packaging recommendations</li>
                   <li>Experimentation roadmap</li>
                 </ul>
               </div>
               <div class="service-card__block">
                 <p class="service-card__label">Outcomes</p>
                 <ul>
-                  <li>Higher conversion</li>
-                  <li>Better ARPU / LTV</li>
-                  <li>Clear next steps</li>
+                  <li>Clearer conversion path</li>
+                  <li>Stronger ARPU / LTV trajectory</li>
+                  <li>Next experiments prioritized</li>
                 </ul>
               </div>
             </article>
             <article class="service-card glass">
               <h3 class="service-card__title">Ongoing Optimization</h3>
               <p class="service-card__desc">
-                Continuous experiments on paywalls, checkout, and packaging.
+                Continuous experiments on paywalls, checkout, and packaging—monthly rhythm.
               </p>
               <ul>
-                <li>Monthly experiments</li>
-                <li>New monetization concepts</li>
-                <li>Performance analysis</li>
+                <li>Prioritized experiment backlog</li>
+                <li>New monetization concepts &amp; variants</li>
+                <li>Performance readouts</li>
                 <li>Iteration on paywalls &amp; checkout</li>
               </ul>
             </article>
             <article class="service-card glass">
               <h3 class="service-card__title">Monetization System Design</h3>
               <p class="service-card__desc">
-                Build or rebuild your monetization foundation.
+                When you’re building or rebuilding paywall, packaging, and upgrade logic across products.
               </p>
               <ul>
-                <li>Paywall systems</li>
-                <li>Upgrade logic</li>
+                <li>Paywall &amp; entitlement patterns</li>
+                <li>Upgrade &amp; cross-sell logic</li>
                 <li>Packaging strategy</li>
                 <li>Cross-product monetization</li>
               </ul>
@@ -352,132 +520,124 @@
             <article class="service-card service-card--accent glass">
               <h3 class="service-card__title">Custom</h3>
               <p class="service-card__desc">
-                Tailored to your product, team, and growth stage.
+                Advisory, workshops, or hybrid with your internal team—scoped to your stage.
               </p>
-              <a class="service-card__link" href="#contact">Discuss scope →</a>
+              <a class="service-card__link" href="#lead">Scope a call →</a>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Case studies -->
-      <section class="section section--band" id="work">
+      <!-- Pricing / Investment -->
+      <section class="section section--band" id="pricing">
         <div class="container">
-          <p class="section__eyebrow">Selected impact</p>
-          <h2 class="section__title">Revenue outcomes—measured, not decorated</h2>
-          <div class="cases">
-            <article class="case glass">
-              <p class="case__metric">+$32M</p>
-              <p class="case__label">ARR · Checkout redesign</p>
-              <p class="case__text">
-                End-to-end checkout to reduce friction and lift conversion—simpler
-                flow, clearer pricing, stronger trust.
-              </p>
+          <p class="section__eyebrow">Investment</p>
+          <h2 class="section__title">How pricing works</h2>
+          <p class="section__subtitle pricing__intro">
+            No surprise invoices—scope is fixed up front. Exact fees depend on
+            surface area, data access, and engineering touchpoints; we align on
+            numbers after a short fit call.
+          </p>
+          <div class="pricing-grid">
+            <article class="price-card glass">
+              <p class="price-card__label">Project</p>
+              <h3 class="price-card__title">Project fee</h3>
+              <p class="price-card__for">Best when you need a sharp diagnosis + direction in weeks.</p>
+              <ul class="price-card__list">
+                <li>Fixed scope &amp; timeline</li>
+                <li>Defined deliverables &amp; success criteria</li>
+                <li>One upfront quote after scoping</li>
+              </ul>
+              <a class="btn btn--secondary btn--block" href="#lead">Get a quote</a>
             </article>
-            <article class="case glass">
-              <p class="case__metric">+$14M</p>
-              <p class="case__label">ARR · Bundled merchandising</p>
-              <p class="case__text">
-                New packaging and bundling across products—better value story,
-                optimized plan structure.
-              </p>
+            <article class="price-card glass price-card--featured">
+              <p class="price-card__badge">Most common</p>
+              <p class="price-card__label">Optimize</p>
+              <h3 class="price-card__title">Monthly retainer</h3>
+              <p class="price-card__for">Best when you want continuous experiments and iteration.</p>
+              <ul class="price-card__list">
+                <li>Agreed capacity per month</li>
+                <li>Rolling experiment backlog</li>
+                <li>Quarterly goals &amp; readouts</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#lead">Discuss retainer</a>
             </article>
-            <article class="case glass">
-              <p class="case__metric">0→1</p>
-              <p class="case__label">Paywall platform</p>
-              <p class="case__text">
-                Scalable paywall system across products—monetization at scale,
-                standardized experimentation.
-              </p>
+            <article class="price-card glass">
+              <p class="price-card__label">Systems</p>
+              <h3 class="price-card__title">Milestone / phase</h3>
+              <p class="price-card__for">Best for platform work, multi-product, or 0→1 paywall systems.</p>
+              <ul class="price-card__list">
+                <li>Phased milestones</li>
+                <li>Aligns with roadmap &amp; releases</li>
+                <li>Optional embedded with your team</li>
+              </ul>
+              <a class="btn btn--secondary btn--block" href="#lead">Scope systems work</a>
             </article>
           </div>
+          <p class="pricing__footnote">
+            <strong>Business model in short:</strong> focused project work for fast value → retainer
+            for compounding experiments → larger system design when you’re scaling
+            monetization across products. Optional advisory where a full project
+            isn’t the fit yet.
+          </p>
         </div>
       </section>
 
-      <!-- About -->
-      <section class="section" id="about">
-        <div class="container about">
+      <!-- Principles (solution-focused, no bio) -->
+      <section class="section section--band" id="principles">
+        <div class="container about about--compact">
           <div class="about__main">
-            <p class="section__eyebrow">About · AI Native Agency</p>
-            <h2 class="section__title">Denis Sergeychik</h2>
-            <p class="about__role">
-              Design Manager, Adobe · Ex-Apple (3 yrs) · Monetization &amp; growth
-            </p>
+            <p class="section__eyebrow">How we work</p>
+            <h2 class="section__title">Outcomes over optics</h2>
             <p>
-              I’m launching <strong>AI Native Agency</strong> to help product-led
-              teams fix the highest-leverage part of monetization: the path to
-              payment—checkout, upgrades, packaging, and experimentation.
+              Work focuses on your funnel: where value becomes obvious, where
+              you ask for payment, what buyers see at checkout, and how experiments
+              compound. Work is scoped for measurable movement on conversion, ARPU,
+              and expansion—not decks for their own sake.
             </p>
-            <p>
-              Over 15+ years I’ve worked on commerce, platform, and PLG systems.
-              Most recently I’ve led monetization work driving tens of millions in
-              incremental ARR. Adobe and Apple sharpened how I think about trust,
-              clarity, and craft at scale—this practice applies that bar to your
-              revenue funnel.
+            <p class="about__limited">
+              Limited concurrent projects so each one gets depth, not a
+              rotating cast.
             </p>
-            <div class="about__grid">
-              <div>
-                <h3 class="about__h">How I work</h3>
-                <p>Systems, not surface tweaks:</p>
-                <ul>
-                  <li>Where value becomes undeniable</li>
-                  <li>When you ask for money—and what you ask for</li>
-                  <li>How plans, bundles, and cross-sell read in-product</li>
-                  <li>What to test next, with honest instrumentation</li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="about__h">Philosophy</h3>
-                <p>
-                  Good monetization isn’t dark patterns—it’s clarity, timing, and
-                  alignment between price and value. AI should speed rigor, not
-                  replace judgment.
-                </p>
-              </div>
-            </div>
-            <p class="about__limited">Select engagements so work stays hands-on.</p>
           </div>
           <aside class="about__aside glass">
             <p class="about__quote">
-              <strong>AI Native Agency</strong> — checkout-grade craft, revenue
-              accountability, and a roadmap toward agent-assisted monetization ops.
+              <strong>Principle:</strong> Good monetization is clarity, timing, and
+              value alignment. AI accelerates rigor and delivery—it doesn’t replace
+              judgment on what ships to customers.
             </p>
           </aside>
         </div>
       </section>
 
-      <!-- Contact -->
-      <section class="section section--contact" id="contact">
-        <div class="container">
-          <div class="contact glass">
-            <div class="contact__copy">
-              <p class="section__eyebrow">Get in touch</p>
-              <h2 class="contact__title">Tell me about your checkout and revenue goals</h2>
-              <p class="contact__sub">
-                Short intro is enough—I’ll reply with whether we’re a fit and
-                suggested next step (often a focused call or sprint scoping).
-              </p>
-              <ul class="contact__list">
-                <li>Product, stage, and self-serve motion</li>
-                <li>Checkout / upgrade / packaging pain</li>
-                <li>North-star metrics (conversion, ARPU, expansion)</li>
-                <li>Whether you’re exploring AI or agents on the roadmap</li>
-              </ul>
-            </div>
-            <div class="contact__actions">
-              <a class="btn btn--primary btn--lg btn--block" href="mailto:dsergeyc@gmail.com?subject=AI%20Native%20Agency%20%E2%80%94%20checkout%20%26%20monetization">
-                dsergeyc@gmail.com
-              </a>
-              <a
-                class="btn btn--secondary btn--block"
-                href="https://linkedin.com/in/denis-sergeychik"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn
-              </a>
-              <p class="contact__fine">Limited availability</p>
-            </div>
+      <!-- Lead capture -->
+      <section class="section section--band" id="lead">
+        <div class="container narrow">
+          <div class="lead-cap glass">
+            <h2 class="lead-cap__title">Get your monetization audit</h2>
+            <p class="lead-cap__sub">
+              One field, low friction—we’ll reply with fit and a suggested next step.
+            </p>
+            <form class="lead-cap__form" id="leadForm" novalidate>
+              <label class="visually-hidden" for="workEmail">Work email</label>
+              <input
+                class="lead-cap__input"
+                type="email"
+                id="workEmail"
+                name="email"
+                placeholder="Work email"
+                autocomplete="email"
+                required
+              />
+              <button class="btn btn--primary lead-cap__btn" type="submit">
+                Request audit
+              </button>
+            </form>
+            <p class="lead-cap__fine">
+              No spam.
+              <a href="mailto:dsergeyc@gmail.com">Email the team</a>
+              instead if you prefer.
+            </p>
           </div>
         </div>
       </section>
@@ -487,14 +647,15 @@
       <div class="container footer__inner">
         <div>
           <p class="footer__brand">AI Native Agency</p>
-          <p class="footer__tagline">Denis Sergeychik · Checkout &amp; monetization for PLG SaaS</p>
+          <p class="footer__tagline">Premium checkout &amp; monetization for PLG SaaS</p>
         </div>
-        <p class="footer__legal">
-          Independent practice. Not affiliated with or endorsed by Adobe or Apple.
-        </p>
+        <p class="footer__legal">© <span id="y"></span> AI Native Agency</p>
       </div>
     </footer>
 
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
     <script src="app.js" defer></script>
   </body>
 </html>
